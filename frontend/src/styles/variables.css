@@ -1,0 +1,60 @@
+:root {
+  /* Backgrounds */
+  --color-bg: #080510;
+  --color-bg-secondary: #120b1f;
+
+  /* Arcade colors */
+  --color-pink: #ff2bd6;
+  --color-purple: #9d4edd;
+  --color-blue: #00e5ff;
+  --color-green: #39ff14;
+
+  /* Neutral colors */
+  --color-white: #f8f8f2;
+  --color-gray: #a0a0b0;
+
+  /* Text */
+  --color-text: var(--color-white);
+  --color-text-muted: var(--color-gray);
+
+  /* Fonts */
+  --font-title: "Press Start 2P", monospace;
+  --font-body: "VT323", monospace;
+
+  /* Font sizes */
+  --font-xs: 0.75rem;
+  --font-sm: 1rem;
+  --font-md: 1.25rem;
+  --font-lg: 1.75rem;
+  --font-xl: 2.5rem;
+  --font-xxl: 4rem;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+
+  /* Borders */
+  --border-sm: 2px;
+  --border-md: 4px;
+
+  /* Neon shadows */
+  --shadow-pink:
+    0 0 5px var(--color-pink),
+    0 0 10px var(--color-pink),
+    0 0 20px var(--color-pink);
+
+  --shadow-blue:
+    0 0 5px var(--color-blue),
+    0 0 10px var(--color-blue),
+    0 0 20px var(--color-blue);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 300ms ease;
+
+  /* Layout */
+  --max-width: 1200px;
+}

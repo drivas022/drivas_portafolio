@@ -1,13 +1,14 @@
-import './App.css';
-
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <h1>Portafllio Diego Rivas</h1>
-        <p>Hola!</p>
-      </header>
-    </div>
+    <main className="container">
+      <h1 className="arcade-title animate-neon">
+        Portafolio Diego Rivas
+      </h1>
+
+      <p className="animate-blink">
+        INSERT COIN
+      </p>
+    </main>
   );
 }
 
